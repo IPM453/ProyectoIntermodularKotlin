@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProyectoIntermodular</string>
+    <string name="pantalla_inicio">PantallaInicio</string>
+    <string name="pantalla_reservas">PantallaReservas</string>
+    <string name="pantalla_perfil">PantallaPerfil</string>
+    <string name="nueva_reserva">PantallaAgregarReserva</string>
+    <string name="editar_reserva">PantallaEditarReserva</string>
+    <string name="usuario_login">Introduzca un nombre de usuario</string>
+    <string name="password_login">Introduzca una contraseña</string>
+</resources>
